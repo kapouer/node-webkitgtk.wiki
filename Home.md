@@ -4,7 +4,7 @@ How to
 Use it as a gui tool ?
 ----------------------
 
-Since webkitgtk >= 2.7.4, transparent windows are possible), see ![this snapshot](https://cloud.githubusercontent.com/assets/131406/6050146/9dba5fc0-acbd-11e4-8488-52004f3655cb.png)
+Since webkitgtk >= 2.7.4, transparent windows are possible, see ![this snapshot](https://cloud.githubusercontent.com/assets/131406/6050146/9dba5fc0-acbd-11e4-8488-52004f3655cb.png)
 
 and this code:
 
