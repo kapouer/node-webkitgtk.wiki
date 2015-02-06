@@ -1,12 +1,13 @@
 How to
 ======
 
-Use it as a gui tool ?
-----------------------
+display HTML5 widgets on your desktop (linux)
+---------------------------------------------
 
 Since webkitgtk >= 2.7.4, transparent windows are possible, see ![this snapshot](https://cloud.githubusercontent.com/assets/131406/6050146/9dba5fc0-acbd-11e4-8488-52004f3655cb.png)
 
-and this code:
+Currently incomplete (there is no drag handlers, for example), it is still interesting to see
+how it's done using this code:
 
 ```
 var W = require('webkitgtk')
