@@ -1,5 +1,10 @@
-How to
-======
+which version of webkitgtk is best to use with node-webkitgtk right now ?
+-------------------------------------------------------------------------
+webkitgtk often becomes stable enough only after a few patch releases, so
+here i keep notes about which versions can be run in a production environment.
+- 2.14.7
+- 2.16.3
+
 
 display HTML5 widgets on your desktop (linux)
 ---------------------------------------------
